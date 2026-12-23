@@ -1,0 +1,538 @@
+{
+    "inflation_rate": [
+        {
+            "page": 1,
+            "pages": 1,
+            "per_page": 100,
+            "total": 16,
+            "sourceid": "2",
+            "lastupdated": "2026-11-11"
+        },
+        [
+            {
+                "indicator": {
+                    "id": "FP.CPI.TOTL.ZG",
+                    "value": "Inflation, consumer prices (annual %)"
+                },
+                "country": {
+                    "id": "MY",
+                    "value": "Malaysia"
+                },
+                "countryiso3code": "MYS",
+                "date": "2025",
+                "value": 1.38060872293691,
+                "unit": "",
+                "obs_status": "",
+                "decimal": 1
+            },
+            {
+                "indicator": {
+                    "id": "FP.CPI.TOTL.ZG",
+                    "value": "Inflation, consumer prices (annual %)"
+                },
+                "country": {
+                    "id": "MY",
+                    "value": "Malaysia"
+                },
+                "countryiso3code": "MYS",
+                "date": "2024",
+                "value": 1.834100204499,
+                "unit": "",
+                "obs_status": "",
+                "decimal": 1
+            },
+            {
+                "indicator": {
+                    "id": "FP.CPI.TOTL.ZG",
+                    "value": "Inflation, consumer prices (annual %)"
+                },
+                "country": {
+                    "id": "MY",
+                    "value": "Malaysia"
+                },
+                "countryiso3code": "MYS",
+                "date": "2023",
+                "value": 2.48886560125753,
+                "unit": "",
+                "obs_status": "",
+                "decimal": 1
+            },
+            {
+                "indicator": {
+                    "id": "FP.CPI.TOTL.ZG",
+                    "value": "Inflation, consumer prices (annual %)"
+                },
+                "country": {
+                    "id": "MY",
+                    "value": "Malaysia"
+                },
+                "countryiso3code": "MYS",
+                "date": "2022",
+                "value": 3.37869862549928,
+                "unit": "",
+                "obs_status": "",
+                "decimal": 1
+            },
+            {
+                "indicator": {
+                    "id": "FP.CPI.TOTL.ZG",
+                    "value": "Inflation, consumer prices (annual %)"
+                },
+                "country": {
+                    "id": "MY",
+                    "value": "Malaysia"
+                },
+                "countryiso3code": "MYS",
+                "date": "2021",
+                "value": 2.47710241465446,
+                "unit": "",
+                "obs_status": "",
+                "decimal": 1
+            },
+            {
+                "indicator": {
+                    "id": "FP.CPI.TOTL.ZG",
+                    "value": "Inflation, consumer prices (annual %)"
+                },
+                "country": {
+                    "id": "MY",
+                    "value": "Malaysia"
+                },
+                "countryiso3code": "MYS",
+                "date": "2020",
+                "value": -1.13870215393049,
+                "unit": "",
+                "obs_status": "",
+                "decimal": 1
+            },
+            {
+                "indicator": {
+                    "id": "FP.CPI.TOTL.ZG",
+                    "value": "Inflation, consumer prices (annual %)"
+                },
+                "country": {
+                    "id": "MY",
+                    "value": "Malaysia"
+                },
+                "countryiso3code": "MYS",
+                "date": "2019",
+                "value": 0.662891865764326,
+                "unit": "",
+                "obs_status": "",
+                "decimal": 1
+            },
+            {
+                "indicator": {
+                    "id": "FP.CPI.TOTL.ZG",
+                    "value": "Inflation, consumer prices (annual %)"
+                },
+                "country": {
+                    "id": "MY",
+                    "value": "Malaysia"
+                },
+                "countryiso3code": "MYS",
+                "date": "2018",
+                "value": 0.884709160571235,
+                "unit": "",
+                "obs_status": "",
+                "decimal": 1
+            },
+            {
+                "indicator": {
+                    "id": "FP.CPI.TOTL.ZG",
+                    "value": "Inflation, consumer prices (annual %)"
+                },
+                "country": {
+                    "id": "MY",
+                    "value": "Malaysia"
+                },
+                "countryiso3code": "MYS",
+                "date": "2017",
+                "value": 3.87120115774237,
+                "unit": "",
+                "obs_status": "",
+                "decimal": 1
+            },
+            {
+                "indicator": {
+                    "id": "FP.CPI.TOTL.ZG",
+                    "value": "Inflation, consumer prices (annual %)"
+                },
+                "country": {
+                    "id": "MY",
+                    "value": "Malaysia"
+                },
+                "countryiso3code": "MYS",
+                "date": "2016",
+                "value": 2.09056659525742,
+                "unit": "",
+                "obs_status": "",
+                "decimal": 1
+            },
+            {
+                "indicator": {
+                    "id": "FP.CPI.TOTL.ZG",
+                    "value": "Inflation, consumer prices (annual %)"
+                },
+                "country": {
+                    "id": "MY",
+                    "value": "Malaysia"
+                },
+                "countryiso3code": "MYS",
+                "date": "2015",
+                "value": 2.10438980238358,
+                "unit": "",
+                "obs_status": "",
+                "decimal": 1
+            },
+            {
+                "indicator": {
+                    "id": "FP.CPI.TOTL.ZG",
+                    "value": "Inflation, consumer prices (annual %)"
+                },
+                "country": {
+                    "id": "MY",
+                    "value": "Malaysia"
+                },
+                "countryiso3code": "MYS",
+                "date": "2014",
+                "value": 3.14299050879095,
+                "unit": "",
+                "obs_status": "",
+                "decimal": 1
+            },
+            {
+                "indicator": {
+                    "id": "FP.CPI.TOTL.ZG",
+                    "value": "Inflation, consumer prices (annual %)"
+                },
+                "country": {
+                    "id": "MY",
+                    "value": "Malaysia"
+                },
+                "countryiso3code": "MYS",
+                "date": "2013",
+                "value": 2.10501231233612,
+                "unit": "",
+                "obs_status": "",
+                "decimal": 1
+            },
+            {
+                "indicator": {
+                    "id": "FP.CPI.TOTL.ZG",
+                    "value": "Inflation, consumer prices (annual %)"
+                },
+                "country": {
+                    "id": "MY",
+                    "value": "Malaysia"
+                },
+                "countryiso3code": "MYS",
+                "date": "2012",
+                "value": 1.66357102479205,
+                "unit": "",
+                "obs_status": "",
+                "decimal": 1
+            },
+            {
+                "indicator": {
+                    "id": "FP.CPI.TOTL.ZG",
+                    "value": "Inflation, consumer prices (annual %)"
+                },
+                "country": {
+                    "id": "MY",
+                    "value": "Malaysia"
+                },
+                "countryiso3code": "MYS",
+                "date": "2011",
+                "value": 3.1744709215131,
+                "unit": "",
+                "obs_status": "",
+                "decimal": 1
+            },
+            {
+                "indicator": {
+                    "id": "FP.CPI.TOTL.ZG",
+                    "value": "Inflation, consumer prices (annual %)"
+                },
+                "country": {
+                    "id": "MY",
+                    "value": "Malaysia"
+                },
+                "countryiso3code": "MYS",
+                "date": "2010",
+                "value": 1.62285235577035,
+                "unit": "",
+                "obs_status": "",
+                "decimal": 1
+            }
+        ]
+    ],
+    "gdp_growth": [
+        {
+            "page": 1,
+            "pages": 1,
+            "per_page": 100,
+            "total": 16,
+            "sourceid": "2",
+            "lastupdated": "2026-11-11"
+        },
+        [
+            {
+                "indicator": {
+                    "id": "NY.GDP.MKTP.KD.ZG",
+                    "value": "GDP growth (annual %)"
+                },
+                "country": {
+                    "id": "MY",
+                    "value": "Malaysia"
+                },
+                "countryiso3code": "MYS",
+                "date": "2025",
+                "value": 5.17127082911057,
+                "unit": "",
+                "obs_status": "",
+                "decimal": 1
+            },
+            {
+                "indicator": {
+                    "id": "NY.GDP.MKTP.KD.ZG",
+                    "value": "GDP growth (annual %)"
+                },
+                "country": {
+                    "id": "MY",
+                    "value": "Malaysia"
+                },
+                "countryiso3code": "MYS",
+                "date": "2024",
+                "value": 5.10545921024041,
+                "unit": "",
+                "obs_status": "",
+                "decimal": 1
+            },
+            {
+                "indicator": {
+                    "id": "NY.GDP.MKTP.KD.ZG",
+                    "value": "GDP growth (annual %)"
+                },
+                "country": {
+                    "id": "MY",
+                    "value": "Malaysia"
+                },
+                "countryiso3code": "MYS",
+                "date": "2023",
+                "value": 3.5370638041057,
+                "unit": "",
+                "obs_status": "",
+                "decimal": 1
+            },
+            {
+                "indicator": {
+                    "id": "NY.GDP.MKTP.KD.ZG",
+                    "value": "GDP growth (annual %)"
+                },
+                "country": {
+                    "id": "MY",
+                    "value": "Malaysia"
+                },
+                "countryiso3code": "MYS",
+                "date": "2022",
+                "value": 9.03173723044451,
+                "unit": "",
+                "obs_status": "",
+                "decimal": 1
+            },
+            {
+                "indicator": {
+                    "id": "NY.GDP.MKTP.KD.ZG",
+                    "value": "GDP growth (annual %)"
+                },
+                "country": {
+                    "id": "MY",
+                    "value": "Malaysia"
+                },
+                "countryiso3code": "MYS",
+                "date": "2021",
+                "value": 3.31534954399166,
+                "unit": "",
+                "obs_status": "",
+                "decimal": 1
+            },
+            {
+                "indicator": {
+                    "id": "NY.GDP.MKTP.KD.ZG",
+                    "value": "GDP growth (annual %)"
+                },
+                "country": {
+                    "id": "MY",
+                    "value": "Malaysia"
+                },
+                "countryiso3code": "MYS",
+                "date": "2020",
+                "value": -5.45684658426701,
+                "unit": "",
+                "obs_status": "",
+                "decimal": 1
+            },
+            {
+                "indicator": {
+                    "id": "NY.GDP.MKTP.KD.ZG",
+                    "value": "GDP growth (annual %)"
+                },
+                "country": {
+                    "id": "MY",
+                    "value": "Malaysia"
+                },
+                "countryiso3code": "MYS",
+                "date": "2019",
+                "value": 4.41318742129586,
+                "unit": "",
+                "obs_status": "",
+                "decimal": 1
+            },
+            {
+                "indicator": {
+                    "id": "NY.GDP.MKTP.KD.ZG",
+                    "value": "GDP growth (annual %)"
+                },
+                "country": {
+                    "id": "MY",
+                    "value": "Malaysia"
+                },
+                "countryiso3code": "MYS",
+                "date": "2018",
+                "value": 4.84308697634881,
+                "unit": "",
+                "obs_status": "",
+                "decimal": 1
+            },
+            {
+                "indicator": {
+                    "id": "NY.GDP.MKTP.KD.ZG",
+                    "value": "GDP growth (annual %)"
+                },
+                "country": {
+                    "id": "MY",
+                    "value": "Malaysia"
+                },
+                "countryiso3code": "MYS",
+                "date": "2017",
+                "value": 5.81272240983328,
+                "unit": "",
+                "obs_status": "",
+                "decimal": 1
+            },
+            {
+                "indicator": {
+                    "id": "NY.GDP.MKTP.KD.ZG",
+                    "value": "GDP growth (annual %)"
+                },
+                "country": {
+                    "id": "MY",
+                    "value": "Malaysia"
+                },
+                "countryiso3code": "MYS",
+                "date": "2016",
+                "value": 4.44978139761541,
+                "unit": "",
+                "obs_status": "",
+                "decimal": 1
+            },
+            {
+                "indicator": {
+                    "id": "NY.GDP.MKTP.KD.ZG",
+                    "value": "GDP growth (annual %)"
+                },
+                "country": {
+                    "id": "MY",
+                    "value": "Malaysia"
+                },
+                "countryiso3code": "MYS",
+                "date": "2015",
+                "value": 5.09153242155011,
+                "unit": "",
+                "obs_status": "",
+                "decimal": 1
+            },
+            {
+                "indicator": {
+                    "id": "NY.GDP.MKTP.KD.ZG",
+                    "value": "GDP growth (annual %)"
+                },
+                "country": {
+                    "id": "MY",
+                    "value": "Malaysia"
+                },
+                "countryiso3code": "MYS",
+                "date": "2014",
+                "value": 6.00672194558203,
+                "unit": "",
+                "obs_status": "",
+                "decimal": 1
+            },
+            {
+                "indicator": {
+                    "id": "NY.GDP.MKTP.KD.ZG",
+                    "value": "GDP growth (annual %)"
+                },
+                "country": {
+                    "id": "MY",
+                    "value": "Malaysia"
+                },
+                "countryiso3code": "MYS",
+                "date": "2013",
+                "value": 4.69372252557893,
+                "unit": "",
+                "obs_status": "",
+                "decimal": 1
+            },
+            {
+                "indicator": {
+                    "id": "NY.GDP.MKTP.KD.ZG",
+                    "value": "GDP growth (annual %)"
+                },
+                "country": {
+                    "id": "MY",
+                    "value": "Malaysia"
+                },
+                "countryiso3code": "MYS",
+                "date": "2012",
+                "value": 5.47345419253853,
+                "unit": "",
+                "obs_status": "",
+                "decimal": 1
+            },
+            {
+                "indicator": {
+                    "id": "NY.GDP.MKTP.KD.ZG",
+                    "value": "GDP growth (annual %)"
+                },
+                "country": {
+                    "id": "MY",
+                    "value": "Malaysia"
+                },
+                "countryiso3code": "MYS",
+                "date": "2011",
+                "value": 5.29391283414003,
+                "unit": "",
+                "obs_status": "",
+                "decimal": 1
+            },
+            {
+                "indicator": {
+                    "id": "NY.GDP.MKTP.KD.ZG",
+                    "value": "GDP growth (annual %)"
+                },
+                "country": {
+                    "id": "MY",
+                    "value": "Malaysia"
+                },
+                "countryiso3code": "MYS",
+                "date": "2010",
+                "value": 7.42484738326097,
+                "unit": "",
+                "obs_status": "",
+                "decimal": 1
+            }
+        ]
+    ]
+}

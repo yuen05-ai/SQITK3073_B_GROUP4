@@ -1,0 +1,655 @@
+:root {
+    --rec-color: var(--teal);
+    --accent: var(--teal);
+}
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #f4f7fb;
+    color: #192b42;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Top navigation */
+.topbar {
+    background: white;
+    border-bottom: 1px solid #dfe6ef;
+}
+
+.nav-inner,
+.market-page {
+    width: min(1120px, 92%);
+    margin: 0 auto;
+}
+
+.nav-inner {
+    min-height: 72px;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    padding: 12px 0;
+}
+
+.brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: #193c79;
+    font-size: 21px;
+    font-weight: 750;
+    text-decoration: none;
+}
+
+.brand-icon {
+    display: grid;
+    place-items: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 11px;
+    background: #246bfd;
+    color: white;
+    font-size: 15px;
+}
+
+.main-menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.nav-link {
+    padding: 9px 16px;
+    border-radius: 24px;
+    color: #52637a;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #1858d5;
+    background: #e8efff;
+}
+
+/* Page heading */
+.market-page {
+    padding: 36px 0 48px;
+}
+
+.market-page h1 {
+    margin: 0;
+    font-size: clamp(28px, 4vw, 38px);
+    letter-spacing: -1px;
+}
+
+.market-subtitle {
+    margin: 8px 0 24px;
+    color: #596c83;
+}
+
+/* KPI cards */
+.metric-row {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.metric-card,
+.chart-card {
+    background: white;
+    border: 1px solid #dfe6ef;
+    border-radius: 16px;
+}
+
+.metric-card {
+    padding: 17px 22px;
+    border-top: 3px solid;
+}
+
+.metric-label {
+    color: #52637a;
+    font-size: 15px;
+}
+
+.metric-value {
+    display: block;
+    margin-top: 4px;
+    font-size: 34px;
+    line-height: 1.2;
+    font-variant-numeric: tabular-nums;
+}
+
+/* Chart and pill buttons */
+.chart-card {
+    padding: 22px;
+}
+
+.chart-card h2 {
+    margin: 0 0 16px;
+    font-size: 21px;
+}
+
+.trend-switch {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.trend-switch label {
+    position: relative;
+    padding: 9px 16px;
+    border: 1px solid #d9e2ee;
+    border-radius: 24px;
+    background: white;
+    color: #40536d;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.trend-switch input {
+    position: absolute;
+    opacity: 0;
+}
+
+.trend-switch label:has(input[value="u_rate"]:checked) {
+    background: #246bfd;
+    border-color: #246bfd;
+    color: white;
+}
+
+.trend-switch label:has(input[value="p_rate"]:checked) {
+    background: #7955d9;
+    border-color: #7955d9;
+    color: white;
+}
+
+.trend-switch label:has(input:focus-visible) {
+    outline: 3px solid #192b42;
+    outline-offset: 2px;
+}
+
+.chart-source {
+    margin: 10px 0 0;
+    color: #617187;
+    font-size: 13px;
+}
+
+@media (max-width: 650px) {
+    .nav-inner {
+        gap: 12px;
+    }
+
+    .metric-row {
+        grid-template-columns: 1fr;
+    }
+
+    .chart-card {
+        padding: 16px 10px;
+    }
+}
+
+.market-page h1,
+.market-subtitle,
+.metric-card {
+    text-align: center;
+}
+
+.metric-card {
+    padding: 24px 18px;
+    border-top-width: 5px;
+    box-shadow: 0 4px 14px rgba(32, 62, 108, 0.08);
+}
+
+.metric-value {
+    margin: 0 0 8px;
+    font-size: clamp(40px, 4vw, 56px);
+    line-height: 1.1;
+}
+
+.metric-label {
+    color: #192b42;
+    font-size: 18px;
+    font-weight: 650;
+}
+
+.metric-date {
+    margin-top: 6px;
+    color: #596c83;
+    font-size: 14px;
+}
+
+/* Keep the logo and menu on the same row */
+.nav-inner {
+    width: 96%;
+    max-width: 1500px;
+    flex-wrap: nowrap;
+    gap: 20px;
+}
+
+.brand {
+    flex-shrink: 0;
+    white-space: nowrap;
+}
+
+.main-menu {
+    flex: 1;
+    min-width: 0;
+    flex-wrap: nowrap;
+    gap: 4px;
+    overflow-x: auto;
+}
+
+.main-menu .nav-link {
+    flex-shrink: 0;
+    white-space: nowrap;
+    padding: 8px 10px;
+    font-size: 15px;
+}
+
+.main-menu {
+    justify-content: safe center;
+}
+.main-menu {
+    gap: clamp(12px, 1.5vw, 24px);
+    justify-content: safe center;
+}
+
+.main-menu .nav-link {
+    padding: 9px 8px;
+    font-size: 15px;
+    white-space: nowrap;
+}
+/* ===== Module 1 Dashboard ===== */
+
+.m1-page {
+    width: min(1320px, 94%);
+    display: grid;
+    gap: 14px;
+    padding: 16px 0;
+}
+
+.m1-page h1 {
+    font-size: clamp(24px, 2vw, 32px);
+    text-align: left;
+    margin: 0;
+    color: var(--ink);
+}
+
+
+/* ===== KPI Cards ===== */
+
+.m1-page .metric-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin: 0;
+}
+
+.m1-page .metric-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+
+    padding: 14px 20px;
+    border-radius: 16px;
+    border-top-width: 3px;
+
+    background: var(--card);
+    box-shadow: var(--shadow);
+
+    transition: transform 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+.m1-page .metric-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 22px rgba(30, 70, 130, 0.13);
+}
+
+.m1-card-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.m1-icon {
+    width: 44px;
+    height: 44px;
+
+    display: grid;
+    place-items: center;
+
+    border-radius: 13px;
+    font-size: 22px;
+    flex-shrink: 0;
+}
+
+.m1-page .metric-label {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--ink);
+    text-align: left;
+}
+
+.m1-page .metric-value {
+    font-size: clamp(26px, 2.3vw, 38px);
+    font-weight: 750;
+    margin: 0;
+}
+
+
+/* ===== Chart Selection Buttons ===== */
+
+.m1-tabs {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.m1-tabs label {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 9px 20px;
+
+    border-radius: 30px;
+    border: 1px solid var(--border);
+
+    background: var(--card);
+    color: var(--muted);
+
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+
+    transition: background 0.2s ease,
+                color 0.2s ease;
+}
+
+.m1-tabs input {
+    position: absolute;
+    opacity: 0;
+    width: 1px;
+    height: 1px;
+}
+
+.m1-tabs label:hover {
+    background: var(--blue-tint);
+    color: var(--blue);
+}
+
+.m1-tabs label:has(input:checked) {
+    background: #246bfd;
+    border-color: #246bfd;
+    color: white;
+
+    box-shadow: 0 3px 8px rgba(36, 107, 253, 0.2);
+}
+
+.m1-tabs label:has(input:focus-visible) {
+    outline: 3px solid var(--blue);
+    outline-offset: 3px;
+}
+
+
+/* ===== Main Content ===== */
+
+.m1-content {
+    display: grid;
+    grid-template-columns: minmax(0, 7fr) minmax(300px, 3fr);
+    gap: 16px;
+
+    min-height: 0;
+    min-width: 0;
+}
+
+.m1-page .chart-card {
+    display: grid;
+    grid-template-rows: minmax(0, 1fr) auto;
+
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+
+    padding: 12px 18px;
+    margin: 0;
+
+    box-shadow: var(--shadow);
+
+    min-width: 0;
+    min-height: 0;
+}
+
+#m1-chart-display {
+    min-width: 0;
+    min-height: 0;
+}
+
+.m1-page .chart-source {
+    margin: 5px 0 0;
+    font-size: 12px;
+    color: var(--muted);
+}
+
+
+/* ===== Key Insights ===== */
+
+.m1-insights {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    min-height: 0;
+}
+
+.m1-insight-card {
+    flex: 1;
+
+    padding: 20px;
+    border-radius: 18px;
+    border: 1px solid var(--border);
+
+    background: var(--card);
+    box-shadow: var(--shadow);
+}
+
+.m1-insight-card h3 {
+    margin: 0 0 12px;
+    font-size: 19px;
+    color: var(--ink);
+}
+
+.m1-insight-value {
+    font-size: clamp(32px, 3vw, 46px);
+    font-weight: 750;
+    color: var(--blue);
+    line-height: 1.1;
+}
+
+.m1-insight-label {
+    font-size: 14px;
+    color: var(--muted);
+    margin: 5px 0 15px;
+}
+
+.m1-insight-card ul {
+    padding: 12px 0 0 20px;
+    margin: 0;
+    border-top: 1px solid var(--border);
+}
+
+.m1-insight-card li {
+    margin-bottom: 9px;
+    font-size: 14px;
+    line-height: 1.5;
+    color: var(--ink);
+}
+
+.m1-insight-card li::marker {
+    color: var(--blue);
+}
+
+
+/* ===== HR Recommendation ===== */
+
+.m1-recommendation {
+    background: var(--teal-tint);
+
+    padding: 18px 20px;
+
+    border-radius: 18px;
+    border-left: 4px solid var(--teal);
+}
+
+.m1-recommendation h3 {
+    font-size: 17px;
+    margin: 0 0 8px;
+    color: var(--teal);
+}
+
+.m1-recommendation p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--ink);
+    margin: 0;
+}
+
+
+/* ===== Fit Computer Screen ===== */
+
+@media (min-width: 1050px) and (min-height: 680px) {
+
+    .m1-page {
+        height: calc(100dvh - 73px);
+        grid-template-rows: auto auto minmax(0, 1fr);
+    }
+
+    #m1-chart-display {
+        position: relative;
+    }
+
+    #m1-chart-display > * {
+        position: absolute;
+        inset: 0;
+    }
+
+    .m1-insights {
+        overflow-y: auto;
+    }
+}
+
+
+/* ===== Smaller Laptop Screen ===== */
+
+@media (min-width: 1050px) and (max-height: 800px) {
+
+    .m1-page {
+        gap: 10px;
+        padding: 10px 0;
+    }
+
+    .m1-page .metric-card {
+        padding: 10px 16px;
+    }
+
+    .m1-icon {
+        width: 38px;
+        height: 38px;
+        font-size: 19px;
+    }
+
+    .m1-insight-card {
+        padding: 14px 18px;
+    }
+
+    .m1-insight-card li {
+        font-size: 13px;
+        margin-bottom: 6px;
+    }
+
+    .m1-insight-value {
+        font-size: 34px;
+    }
+
+    .m1-recommendation {
+        padding: 13px 16px;
+    }
+
+    .m1-recommendation p {
+        font-size: 13px;
+    }
+}
+
+
+/* ===== Tablet and Mobile ===== */
+
+@media (max-width: 1049px), (max-height: 679px) {
+
+    .m1-content {
+        grid-template-columns: 1fr;
+    }
+
+    #m1-chart-display iframe {
+        height: auto !important;
+    }
+
+    #m1-chart-display .dash-graph {
+        min-height: 350px;
+    }
+
+    .m1-insights {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 750px) {
+
+    .m1-page .metric-row {
+        grid-template-columns: 1fr;
+    }
+
+    .m1-insights {
+        grid-template-columns: 1fr;
+    }
+
+    .m1-tabs label {
+        padding: 8px 14px;
+        font-size: 13px;
+    }
+}
+
+/* MODULE 4 - HR RECOMMENDATION */
+
+.m5 .tip5 {
+    background: color-mix(in srgb, var(--rec-color) 10%, var(--card));
+    border-left: 4px solid var(--rec-color);
+    font-size: 15px;
+    line-height: 1.5;
+    transition: background 0.3s ease,
+                border-color 0.3s ease;
+}
+
+.m5 .tip5 h2 {
+    color: var(--rec-color);
+    margin-bottom: 8px;
+    transition: color 0.3s ease;
+}
+
+/* Module 4 - KPI Card Title */
+
+.m5cards label span {
+    color: var(--ink) !important;
+}
+
+.m5cards label:has(input:checked) span {
+    color: var(--accent) !important;
+}

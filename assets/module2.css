@@ -1,0 +1,613 @@
+/* Module 2 uses the shared tokens in theme.css. */
+.m2-shell {width:min(1320px,92%);margin:18px auto 30px;color:var(--ink)}
+.m2-heading,.m2-nav {display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:14px}
+.m2-heading {justify-content:space-between}
+.m2-heading h1 {margin:0;font-size:clamp(24px,2.2vw,31px);letter-spacing:-.7px}
+.m2-heading span,.m2-kpi small {color:var(--muted);font-size:13px}
+.m2-nav label {cursor:pointer;position:relative;background:var(--card);color:var(--nav);border:1px solid var(--border);border-radius:26px;padding:9px 18px;font-size:14px;font-weight:600}
+.m2-nav input {position:absolute;opacity:0;width:1px}
+.m2-nav label:hover {background:var(--active);color:var(--active-text)}
+.m2-nav label:has(:checked) {background:#246bfd;border-color:#246bfd;color:white!important;box-shadow:0 3px 10px #246bfd25}
+.m2-nav label:has(:focus-visible) {outline:2px solid var(--blue);outline-offset:3px}
+.m2-kpis,.m2-workspace,.m2-workspace aside {display:grid;gap:14px;align-items:start}
+.m2-kpis {grid-template-columns:repeat(5,minmax(0,1fr));margin-bottom:16px;align-items:stretch}
+.m2-kpi,.m2-panel {min-width:0;background:var(--card);border:1px solid var(--border);border-radius:16px;box-shadow:var(--shadow);padding:18px}
+.m2-kpi {border-top:4px solid var(--tone);padding:14px 16px;display:grid;gap:5px;font-weight:600;font-size:14px}
+.m2-kpi strong {font-size:clamp(21px,2vw,29px);color:var(--tone);font-weight:800;font-variant-numeric:tabular-nums}
+.m2-kpi small {font-weight:400}
+@media (hover:hover) {
+ .m2-kpi:hover {border-color:var(--tone);background:color-mix(in srgb,var(--tone) 6%,var(--card));box-shadow:0 8px 22px rgb(30 70 130 / 16%)}
+}
+@media (hover:hover) and (prefers-reduced-motion:no-preference) {
+ .m2-kpi {transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease,background-color .2s ease}
+ .m2-kpi:hover {transform:translateY(-3px)}
+}
+.m2-workspace {grid-template-columns:minmax(0,7fr) minmax(280px,3fr)}
+.m2-workspace aside {min-width:0}
+.m2-shell h2 {font-size:19px;margin:0 0 10px}
+.m2-shell ul {margin:0;padding-left:19px}
+.m2-shell li,.m2-advice p {line-height:1.52;font-size:15px;overflow-wrap:anywhere;margin:0}
+.m2-shell li+li {margin-top:10px}
+.m2-shell li::marker {color:var(--blue)}
+.m2-advice {border-left:4px solid var(--tone);background:color-mix(in srgb,var(--tone) 10%,var(--card))}
+.m2-advice h2 {color:var(--tone)}
+.m2-shell #m2-main-card {overflow:hidden}
+@media(max-width:960px){
+ .m2-kpis {grid-template-columns:repeat(3,minmax(0,1fr))}
+ .m2-workspace {grid-template-columns:1fr}
+}
+@media(max-width:620px){
+ .m2-kpis {grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+ .m2-kpi:last-child {grid-column:1/-1}
+ .m2-nav label {padding:8px 11px;font-size:13px}
+ .m2-kpi,.m2-panel {padding:12px}
+}
+
+/* Module 2 - Overview Layout */
+
+#m2-main-card:has(.m2-overview-grid) {
+    background: transparent;
+    border: none;
+    padding: 0;
+    box-shadow: none;
+}
+
+/* Side-by-side charts */
+.m2-overview-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 4fr) minmax(0, 3fr);
+    gap: 14px;
+    height: 100%;
+}
+
+/* Individual chart cards */
+.m2-chart-panel {
+    background: var(--card);
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow);
+    border-radius: 16px;
+    padding: 10px;
+    min-width: 0;
+    box-sizing: border-box;
+    height: clamp(310px, calc(100vh - 330px), 490px);
+}
+
+/* Desktop layout */
+@media (min-width: 1100px) {
+
+    .m2-shell:has(.m2-overview-grid) {
+        margin: 12px auto 8px;
+    }
+
+    .m2-shell:has(.m2-overview-grid) .m2-heading h1 {
+        font-size: 30px;
+    }
+
+    .m2-shell:has(.m2-overview-grid)
+    :is(.m2-heading, .m2-nav, .m2-kpis) {
+        margin-bottom: 10px;
+    }
+
+    .m2-shell:has(.m2-overview-grid) .m2-kpi {
+        padding: 9px 14px;
+        gap: 3px;
+    }
+
+    .m2-workspace:has(.m2-overview-grid) {
+        grid-template-columns: minmax(0, 7fr) minmax(280px, 3fr);
+        align-items: stretch;
+    }
+
+    #m2-main-card:has(.m2-overview-grid) + #m2-summary {
+        grid-template-rows: 1fr auto;
+        align-items: stretch;
+        gap: 10px;
+    }
+
+    #m2-main-card:has(.m2-overview-grid)
+    + #m2-summary .m2-panel {
+        padding: 14px;
+    }
+
+    #m2-main-card:has(.m2-overview-grid)
+    + #m2-summary :is(li, p) {
+        font-size: 14px;
+        line-height: 1.4;
+    }
+
+    #m2-main-card:has(.m2-overview-grid)
+    + #m2-summary li + li {
+        margin-top: 6px;
+    }
+}
+
+/* Smaller screens */
+@media (max-width: 1099px) {
+
+    .m2-workspace:has(.m2-overview-grid) {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .m2-chart-panel {
+        height: 350px;
+    }
+}
+
+@media (max-width: 760px) {
+
+    .m2-overview-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+/* Module 2 - Risk Tiers Screen Fit */
+
+.m2-risk-chart {
+    height: 100%;
+    width: 100%;
+}
+
+@media (min-width: 1100px) {
+
+    .m2-shell:has(.m2-risk-chart) {
+        margin: 12px auto 8px;
+    }
+
+    .m2-shell:has(.m2-risk-chart) .m2-heading,
+    .m2-shell:has(.m2-risk-chart) .m2-nav {
+        margin-bottom: 10px;
+    }
+
+    .m2-shell:has(.m2-risk-chart) .m2-kpis {
+        margin-bottom: 12px;
+    }
+
+    .m2-shell:has(.m2-risk-chart) .m2-kpi {
+        padding: 9px 16px;
+        gap: 3px;
+    }
+
+    #m2-main-card:has(.m2-risk-chart) {
+        padding: 12px;
+    }
+
+    .m2-workspace:has(.m2-risk-chart) {
+        align-items: stretch;
+    }
+
+    .m2-workspace:has(.m2-risk-chart) #m2-summary {
+        grid-template-rows: 1fr auto;
+        align-items: stretch;
+        gap: 12px;
+    }
+
+    .m2-workspace:has(.m2-risk-chart) #m2-summary .m2-panel {
+        padding: 15px;
+    }
+}
+/* Risk Tiers - Full Screen Layout */
+
+@media (min-width: 1100px) {
+
+    .m2-shell:has(.m2-risk-chart) {
+        height: calc(100dvh - 96px);
+        display: grid;
+        grid-template-rows: auto auto auto minmax(0, 1fr);
+        margin: 12px auto;
+    }
+
+    .m2-workspace:has(.m2-risk-chart) {
+        min-height: 0;
+        align-items: stretch;
+    }
+
+    #m2-main-card:has(.m2-risk-chart) {
+        min-height: 0;
+        padding: 14px;
+        box-sizing: border-box;
+    }
+
+    .m2-workspace:has(.m2-risk-chart) #m2-summary {
+        display: grid;
+        grid-template-rows: 1fr auto;
+        gap: 14px;
+        align-items: stretch;
+    }
+
+    .m2-workspace:has(.m2-risk-chart) #m2-summary .m2-panel {
+        padding: 18px;
+    }
+}
+
+/* =====================================
+   MODULE 2 - FEATURE DRIVERS
+   Integrated Bar Chart and Table
+   ===================================== */
+
+.m2-driver-container {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    min-width: 0;
+    color: var(--ink);
+}
+
+/* Title and legend */
+
+.m2-driver-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+.m2-driver-heading h3 {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--ink);
+    margin: 0;
+}
+
+/* Legend */
+
+.m2-driver-legend {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-size: 13px;
+    color: var(--muted);
+}
+
+.m2-driver-legend span {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.m2-driver-legend i {
+    display: inline-block;
+    width: 13px;
+    height: 13px;
+    border-radius: 3px;
+}
+
+/* Table layout */
+
+.m2-driver-header,
+.m2-driver-row,
+.m2-driver-footer {
+    display: grid;
+    grid-template-columns: 27% 47% 13% 13%;
+    align-items: center;
+}
+
+/* Table header */
+
+.m2-driver-header {
+    background: #F3F7FA;
+    border-radius: 7px 7px 0 0;
+    padding: 11px 0;
+    font-size: 13px;
+    font-weight: 700;
+    color: #475569;
+}
+
+.m2-driver-header > div {
+    text-align: center;
+}
+
+.m2-driver-header > div:first-child {
+    text-align: left;
+    padding-left: 12px;
+}
+
+/* Table body */
+
+.m2-driver-body {
+    display: grid;
+    grid-auto-rows: minmax(34px, 1fr);
+    flex: 1;
+}
+
+.m2-driver-row {
+    border-bottom: 1px solid var(--border);
+    transition: background-color 0.2s ease;
+}
+
+.m2-driver-row:hover {
+    background-color: rgba(37, 99, 235, 0.06);
+}
+
+/* Feature names */
+
+.m2-feature-name {
+    padding-left: 12px;
+    padding-right: 8px;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--ink);
+    overflow-wrap: anywhere;
+}
+
+/* Bar chart area */
+
+.m2-bar-track {
+    position: relative;
+    height: 100%;
+    min-height: 34px;
+}
+
+/* Centre zero line */
+
+.m2-zero-line {
+    position: absolute;
+    left: 50%;
+    top: 0;
+    bottom: 0;
+    width: 1px;
+    background: #94A3B8;
+    z-index: 2;
+}
+
+/* Horizontal bars */
+
+.m2-driver-bar {
+    position: absolute;
+    top: 20%;
+    height: 60%;
+    border-radius: 2px;
+    cursor: pointer;
+    transition: filter 0.2s ease;
+}
+
+.m2-driver-bar:hover {
+    filter: brightness(0.9);
+}
+
+/* Numeric values */
+
+.m2-driver-value {
+    text-align: center;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--ink);
+    font-variant-numeric: tabular-nums;
+}
+
+/* Bottom axis */
+
+.m2-driver-footer {
+    height: 26px;
+}
+
+.m2-driver-axis {
+    position: relative;
+    height: 24px;
+}
+
+.m2-driver-axis span {
+    position: absolute;
+    transform: translateX(-50%);
+    top: 6px;
+    font-size: 12px;
+    color: var(--muted);
+}
+
+/* Dark Mode */
+
+html[data-theme="dark"] .m2-driver-header {
+    background: #27364D;
+    color: #CBD5E1;
+}
+
+html[data-theme="dark"] .m2-driver-row:hover {
+    background: rgba(96, 165, 250, 0.09);
+}
+
+html[data-theme="dark"] .m2-zero-line {
+    background: #64748B;
+}
+
+/* =====================================
+   FEATURE DRIVERS - SCREEN FIT
+   ===================================== */
+
+@media (min-width: 1100px) {
+
+    .m2-shell:has(.m2-driver-container) {
+        height: calc(100dvh - 96px);
+        display: grid;
+        grid-template-rows:
+            auto auto auto minmax(0, 1fr);
+        margin: 12px auto;
+    }
+
+    .m2-shell:has(.m2-driver-container)
+    .m2-heading {
+        margin-bottom: 10px;
+    }
+
+    .m2-shell:has(.m2-driver-container)
+    .m2-nav {
+        margin-bottom: 10px;
+    }
+
+    .m2-shell:has(.m2-driver-container)
+    .m2-kpis {
+        margin-bottom: 12px;
+    }
+
+    .m2-shell:has(.m2-driver-container)
+    .m2-kpi {
+        padding: 9px 16px;
+        gap: 3px;
+    }
+
+    .m2-workspace:has(.m2-driver-container) {
+        min-height: 0;
+        align-items: stretch;
+    }
+
+    #m2-main-card:has(.m2-driver-container) {
+        padding: 16px;
+        min-height: 0;
+        box-sizing: border-box;
+    }
+
+    .m2-workspace:has(.m2-driver-container)
+    #m2-summary {
+        display: grid;
+        grid-template-rows: 1fr auto;
+        align-items: stretch;
+        gap: 14px;
+    }
+
+    .m2-workspace:has(.m2-driver-container)
+    #m2-summary .m2-panel {
+        padding: 18px;
+    }
+}
+
+/* Smaller laptop screens */
+
+@media (min-width: 1100px) and (max-height: 750px) {
+
+    .m2-driver-heading {
+        margin-bottom: 10px;
+    }
+
+    .m2-driver-header {
+        padding: 8px 0;
+    }
+
+    .m2-driver-body {
+        grid-auto-rows: minmax(28px, 1fr);
+    }
+
+    .m2-bar-track {
+        min-height: 28px;
+    }
+
+    .m2-workspace:has(.m2-driver-container)
+    #m2-summary .m2-panel {
+        padding: 13px;
+    }
+
+    .m2-workspace:has(.m2-driver-container)
+    #m2-summary :is(li, p) {
+        font-size: 14px;
+        line-height: 1.4;
+    }
+}
+
+/* =====================================
+   MODULE 2 - HIGH RISK WATCHLIST
+   Internal Table Scrolling
+   ===================================== */
+
+@media (min-width: 1100px) {
+
+    /* Full screen layout */
+    .m2-shell:has(.m2-watchlist-scroll) {
+        height: calc(100dvh - 96px);
+        margin: 12px auto;
+        display: grid;
+        grid-template-rows:
+            auto auto auto minmax(0, 1fr);
+    }
+
+    /* Page heading and navigation */
+    .m2-shell:has(.m2-watchlist-scroll)
+    .m2-heading,
+    .m2-shell:has(.m2-watchlist-scroll)
+    .m2-nav {
+        margin-bottom: 10px;
+    }
+
+    /* KPI cards */
+    .m2-shell:has(.m2-watchlist-scroll)
+    .m2-kpis {
+        margin-bottom: 12px;
+    }
+
+    .m2-shell:has(.m2-watchlist-scroll)
+    .m2-kpi {
+        padding: 9px 16px;
+        gap: 3px;
+    }
+
+    /* Main workspace */
+    .m2-workspace:has(.m2-watchlist-scroll) {
+        min-height: 0;
+        align-items: stretch;
+    }
+
+    /* Left table card */
+    #m2-main-card:has(.m2-watchlist-scroll) {
+        display: grid;
+        grid-template-rows: auto minmax(0, 1fr);
+        min-height: 0;
+        padding: 16px;
+        box-sizing: border-box;
+    }
+
+    /* Table container */
+    .m2-watchlist-scroll {
+        min-height: 0;
+        min-width: 0;
+        height: 100%;
+    }
+
+    /* Scrollable employee table */
+    .m2-watchlist-scroll .dash-table-container,
+    .m2-watchlist-scroll .dash-spreadsheet-container {
+        height: 100% !important;
+        max-height: 100% !important;
+        min-height: 0;
+        box-sizing: border-box;
+    }
+
+    .m2-watchlist-scroll .dash-spreadsheet-inner {
+        max-height: 100% !important;
+        overflow-y: auto !important;
+        overscroll-behavior: contain;
+        scrollbar-width: thin;
+        scrollbar-color: #94A3B8 transparent;
+    }
+
+    /* Right-side cards */
+    .m2-workspace:has(.m2-watchlist-scroll)
+    #m2-summary {
+        display: grid;
+        grid-template-rows: 1fr auto;
+        align-items: stretch;
+        gap: 14px;
+    }
+
+    .m2-workspace:has(.m2-watchlist-scroll)
+    #m2-summary .m2-panel {
+        padding: 16px;
+    }
+}
+
+/* Custom scrollbar */
+
+.m2-watchlist-scroll ::-webkit-scrollbar {
+    width: 7px;
+    height: 7px;
+}
+
+.m2-watchlist-scroll ::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.m2-watchlist-scroll ::-webkit-scrollbar-thumb {
+    background: #CBD5E1;
+    border-radius: 10px;
+}
+
+.m2-watchlist-scroll ::-webkit-scrollbar-thumb:hover {
+    background: #94A3B8;
+}
